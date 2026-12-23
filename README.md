@@ -1,2 +1,1 @@
-# Agent-Practice
-Pay attention to the insights of some big names
+摘抄对我有启发的互联网大佬们，关于Agent的设计与思考
